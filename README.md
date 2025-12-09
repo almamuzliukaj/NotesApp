@@ -33,12 +33,13 @@ This project emphasizes:
 ### 📸 App Screenshots
 
 <p align="center">
-  <img src="LightTheme-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
-  <img src="DarkTheme-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
-  <img src="AddNewNote-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
-  <img src="EditList-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
-  <img src="DeleteNote-NA.jpeg" width="180" style="border-radius:12px;" />
+  <img src="assets/LightTheme-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
+  <img src="assets/DarkTheme-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
+  <img src="assets/AddNewNote-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
+  <img src="assets/EditList-NA.jpeg" width="180" style="border-radius:12px; margin-right:10px;" />
+  <img src="assets/DeleteNote-NA.jpeg" width="180" style="border-radius:12px;" />
 </p>
+
 
 ---
 
